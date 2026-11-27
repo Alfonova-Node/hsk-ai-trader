@@ -89,6 +89,11 @@ Every iteration the agent first invokes the on-chain `riskCheck()` guard, so sto
 
 The `TradingAgent` risk wrapper is pool-agnostic: pointing it at the real HSKSwap V3 Router (swap path through the WHSK/USDT 500-fee pool) is a drop-in change of the swap adapter. The testnet MockPool exists only because the HSKSwap frontend/contracts are not deployed on chain 133.
 
+## Demo assets
+
+- `demo/aevumtrader-demo.mp4` — 27s terminal screencast: live autonomous run on testnet 133, BUY/SELL txs, market shock −5.6% → automatic on-chain stop-loss (`Closed("stop-loss")`, tx `0x49119309…`), explorer verification.
+- `demo/aevumtrader-pitch.pptx` — 10-slide pitch deck for Demo Day (Seoul, Dec 5).
+
 ## License
 
 MIT
