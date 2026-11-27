@@ -92,7 +92,9 @@ The `TradingAgent` risk wrapper is pool-agnostic: pointing it at the real HSKSwa
 ## Demo assets
 
 - `demo/aevumtrader-demo.mp4` — 27s terminal screencast: live autonomous run on testnet 133, BUY/SELL txs, market shock −5.6% → automatic on-chain stop-loss (`Closed("stop-loss")`, tx `0x49119309…`), explorer verification.
-- `demo/aevumtrader-pitch.pptx` — 10-slide pitch deck for Demo Day (Seoul, Dec 5).
+- `demo/aevumtrader-pitch.pptx` — 11-slide pitch deck (incl. live explorer proof screenshots) for Demo Day (Seoul, Dec 5).
+- `demo/pitch-script.md` — 2:30 pitch narration + Q&A prep.
+- `demo/img/` — explorer screenshots (SL tx block 36,278,196; TP tx block 36,276,361, both Success on testnet-explorer.hskchain.net).
 
 ## License
 
